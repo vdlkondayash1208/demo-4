@@ -264,7 +264,7 @@ address { font-style: normal; }
   align-items: center;
   justify-content: center;
   overflow: hidden;
-  background: url('hero_bg.png') center center / cover no-repeat;
+  background: url('hero_bg.jpeg') center center / cover no-repeat;
 }
 .hero-overlay {
   position: absolute;
