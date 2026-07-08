@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { HashRouter, Routes, Route } from 'react-router-dom';
 import Navbar from './components/Navbar.jsx';
 import Hero from './components/Hero.jsx';
 import CourseSection from './components/CourseSection.jsx';
@@ -38,13 +38,12 @@ function useActiveSection() {
 
 export default function App() {
   return (
-    <BrowserRouter>
+    <HashRouter>
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/courses/:category" element={<CategoryPageLayout />} />
         <Route path="/courses/:category/:course" element={<CoursePageLayout />} />
-      </Routes>
-    </BrowserRouter>
+      </Routes>      </HashRouter>
   );
 }
 
